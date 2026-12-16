@@ -153,8 +153,8 @@ function site(o){var input=o.input,count=o.count,res=o.res,E_P=null,E_Q=null,PX,
     pk.hits.forEach(function(h){var m=P.meta[h.row[0]],g=m[1];if(!groups[g]){groups[g]=[];order.push(g)}groups[g].push({row:h.row,m:m})});
     order.sort(function(a,b){return P.groups.indexOf(a)-P.groups.indexOf(b)});np=pk.hits.length;
     order.forEach(function(g,gi){var box=el('div'),ul=el('ul','cards'),it=groups[g],id='g-'+gi;box.appendChild(section(g,id,it.length));box.appendChild(ul);var shown=0;
-     (function more6(){it.slice(shown,shown+6).forEach(function(x){var li=el('li'),a=link(x.m[0],'');a.appendChild(el('b','',x.row[1]));if(x.m[2])a.appendChild(el('span','',x.m[2]));li.appendChild(a);mark(li,M);ul.appendChild(li)});shown+=6;
-      if(shown<it.length){var li=el('li');li.appendChild(more('עוד '+(it.length-shown)+' ב'+g,function(){li.remove();more6()}));ul.appendChild(li)}})();
+     (function more10(){it.slice(shown,shown+10).forEach(function(x){var li=el('li'),a=link(x.m[0],'');a.appendChild(el('b','',x.row[1]));if(x.m[2])a.appendChild(el('span','',x.m[2]));li.appendChild(a);mark(li,M);ul.appendChild(li)});shown+=10;
+      if(shown<it.length){var li=el('li');li.appendChild(more('עוד '+(it.length-shown)+' ב'+g,function(){li.remove();more10()}));ul.appendChild(li)}})();
      chips.push([id,g,it.length]);blocks.push(box)})}
    if(chips.length>1){var nav=el('p','jump');chips.forEach(function(c,i){if(i)nav.appendChild(document.createTextNode(' · '));var a=el('a','',c[1]+' ('+c[2]+')');a.href='#'+c[0];nav.appendChild(a)});res.appendChild(nav)}
    blocks.forEach(function(b){res.appendChild(b)});
