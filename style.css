@@ -292,3 +292,56 @@ details.t{background:var(--paper);border:1px solid var(--line);border-radius:12p
 .hq-miss details{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}
 .hq-miss summary,.hq-ex summary{cursor:pointer;font-weight:700;padding:6px 0;min-height:32px}
 .hq-topics{columns:2 240px;padding-inline-start:20px}.hq-topics li{break-inside:avoid;margin:0 0 6px}.hq-topics a{display:inline-block;padding:4px 0}
+
+
+.hg-tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0 8px}
+.hg-tabs a{border:2px solid var(--navy);border-radius:40px;padding:6px 16px;text-decoration:none;font-weight:700;color:var(--navy);background:var(--paper)}
+.hg-tabs a[aria-current]{background:var(--navy);color:#fff}
+.hg-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:0 0 12px}
+.hg-bar .btn,.hg-bar button{font-size:16px;padding:8px 18px}
+.hg-list{list-style:none;padding:0;margin:0}
+.hg-item{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.hg-head{display:flex;align-items:flex-start;gap:12px}
+.hg-head input{width:26px;height:26px;flex:none;margin-top:2px;accent-color:var(--wine)}
+.hg-head h3{margin:0;font-size:19px;line-height:1.5;flex:1;min-width:0}
+.hg-head label{display:block;cursor:pointer}
+.hg-item.done h3{color:var(--muted);text-decoration:line-through}
+.hg-tag{flex:none;background:var(--wine);color:#fff;border-radius:40px;padding:0 10px;font-size:14px;font-weight:700}
+.hg-item details{margin-top:6px}
+.hg-item summary{cursor:pointer;color:var(--wine);font-weight:700;font-size:16px}
+.hg-q{border-top:1px solid var(--line);padding-top:10px;margin-top:10px;overflow-wrap:anywhere}
+.hg-q p{margin:0;white-space:pre-line}
+.hg-q .hg-ask{font-weight:700;color:var(--navy);margin-bottom:6px}
+.hg-q .hg-src{font-size:14px;color:var(--muted);margin-top:4px}
+.hg-on .hg-sec{display:none}.hg-on .hg-sec.on{display:block}
+@media print{.top,footer,.side,.hero,.draft,.don-band,.up,.hg-tabs,.hg-bar,.hg-extra,.ask{display:none!important}.hg-on .hg-sec.on{display:block}.hg-item{break-inside:avoid;margin:3px 0;padding:3px 10px}.hg-head h3{font-size:14px;line-height:1.4}.hg-head input{width:15px;height:15px}.hg-tag{font-size:11px}h2.sec{margin:6px 0}.note{font-size:12px;margin:4px 0}.hg-item details:not([open]){display:none}body{background:#fff;font-size:14px}}
+
+
+.lu{max-width:800px}
+.lu-box{background:var(--paper);border:3px solid var(--copper);border-radius:20px;padding:18px;margin-top:22px}
+.lu-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.lu-tabs button{flex:1;min-width:96px;min-height:48px;font:inherit;font-weight:700;font-size:18px;border-radius:30px;border:2px solid #b9862f;background:#fff;color:var(--navy);cursor:pointer}
+.lu-tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.lu fieldset{border:1px solid var(--line);border-radius:14px;margin:0 0 12px;padding:10px 14px;min-width:0}
+.lu legend{font-weight:700;color:var(--navy);padding:0 6px}
+.lu .row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.lu input[type=date],.lu input[type=time],.lu select{font:inherit;font-size:18px;min-height:44px;padding:6px 10px;border:2px solid #8a94a6;border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
+.lu label.chk{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:17px}
+.lu label.chk input{width:22px;height:22px}
+.lu [hidden]{display:none!important}
+.lu-demo{background:#fff3cd;border:2px solid #f3a712;border-radius:12px;padding:8px 14px;font-weight:700}
+.lu-row{background:#fff;border:1px solid var(--line);border-inline-start:8px solid var(--copper);border-radius:14px;padding:12px 16px;margin:12px 0}
+.lu-row h3{margin:0;font-size:19px;color:var(--wine)}
+.lu-date{font:900 24px "Frank Ruhl Libre",serif;color:var(--navy);margin:4px 0 0}
+.lu-civil{margin:0;color:#4a4a4a}
+.lu-do{margin:8px 0 0;font-weight:700}
+.lu-warn{background:#fff3cd;border-radius:10px;padding:8px 12px;margin:8px 0 0}
+.lu details summary{cursor:pointer;font-weight:700;color:#0b4f8a;min-height:44px;display:flex;align-items:center}
+.lu-q{border-top:1px solid var(--line);padding:10px 0}
+.lu-q p{margin:2px 0;white-space:pre-line}
+.lu-ask{color:#555}.lu-q .who{display:block;color:var(--wine);font-weight:700;font-size:15px}
+.lu-src{font-size:14px;color:#555}
+.lu-actions{display:flex;flex-wrap:wrap;gap:8px}
+.lu-actions button{font:inherit;cursor:pointer;min-height:44px}
+.lu h2.sec{margin-top:34px}
+.lu ol.years{padding-inline-start:22px}
