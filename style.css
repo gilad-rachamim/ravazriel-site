@@ -383,3 +383,15 @@ details.t{background:var(--paper);border:1px solid var(--line);border-radius:12p
 .lu-actions button{font:inherit;cursor:pointer;min-height:44px}
 .lu h2.sec{margin-top:34px}
 .lu ol.years{padding-inline-start:22px}
+
+
+.ksearch{width:100%;font:inherit;padding:14px 18px;border-radius:40px;border:3px solid #f3a712;background:#fff;margin:20px 0 6px}
+.kchips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;list-style:none;padding:0;margin:14px 0}
+.kchips a{display:flex;align-items:center;min-height:44px;padding:4px 16px;border-radius:40px;background:var(--paper);border:2px solid var(--copper);color:var(--navy);font-weight:700;font-size:17px;text-decoration:none}
+.kit{background:var(--paper);border:1px solid var(--line);border-radius:18px;margin:22px 0;overflow:hidden;box-shadow:0 8px 20px rgba(16,36,63,.08);scroll-margin-top:12px}
+.kit h2{margin:0;padding:14px 20px;background:linear-gradient(135deg,var(--navy),#23456f);color:#fff;font-size:23px;border-bottom:4px solid #f3a712}
+.kit .kq{padding:14px 20px;border-bottom:1px solid var(--line)}.kit .kq:last-child{border-bottom:0}
+.kq h3{margin:0 0 6px;font:600 17px/1.6 Assistant,Arial,sans-serif;color:var(--muted)}.kq p{margin:0;font-size:20px;line-height:1.8}
+.kq .src{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.klinks{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0 20px 16px;margin:0}
+.klinks a{display:block;padding:8px 14px;border-radius:30px;background:#fbf3df;border:1px solid #e8c56a;color:var(--navy);font-weight:700;font-size:16px;text-decoration:none}
